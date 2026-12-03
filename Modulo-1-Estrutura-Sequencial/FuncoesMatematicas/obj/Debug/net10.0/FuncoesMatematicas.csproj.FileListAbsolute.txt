@@ -1,0 +1,14 @@
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/bin/Debug/net10.0/FuncoesMatematicas
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/bin/Debug/net10.0/FuncoesMatematicas.deps.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/bin/Debug/net10.0/FuncoesMatematicas.runtimeconfig.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/bin/Debug/net10.0/FuncoesMatematicas.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/bin/Debug/net10.0/FuncoesMatematicas.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/FuncoesMatematicas.GeneratedMSBuildEditorConfig.editorconfig
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/FuncoesMatematicas.AssemblyInfoInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/FuncoesMatematicas.AssemblyInfo.cs
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/FuncoesMatematicas.csproj.CoreCompileInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/FuncoesMatematicas.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/refint/FuncoesMatematicas.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/FuncoesMatematicas.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/FuncoesMatematicas.genruntimeconfig.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/FuncoesMatematicas/obj/Debug/net10.0/ref/FuncoesMatematicas.dll

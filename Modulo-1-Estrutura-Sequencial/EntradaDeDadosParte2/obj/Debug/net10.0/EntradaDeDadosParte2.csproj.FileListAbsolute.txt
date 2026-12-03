@@ -1,0 +1,14 @@
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/EntradaDeDadosParte2.GeneratedMSBuildEditorConfig.editorconfig
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/EntradaDeDadosParte2.AssemblyInfoInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/EntradaDeDadosParte2.AssemblyInfo.cs
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/EntradaDeDadosParte2.csproj.CoreCompileInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/bin/Debug/net10.0/EntradaDeDadosParte2
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/bin/Debug/net10.0/EntradaDeDadosParte2.deps.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/bin/Debug/net10.0/EntradaDeDadosParte2.runtimeconfig.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/bin/Debug/net10.0/EntradaDeDadosParte2.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/bin/Debug/net10.0/EntradaDeDadosParte2.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/EntradaDeDadosParte2.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/refint/EntradaDeDadosParte2.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/EntradaDeDadosParte2.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/EntradaDeDadosParte2.genruntimeconfig.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDadosParte2/obj/Debug/net10.0/ref/EntradaDeDadosParte2.dll

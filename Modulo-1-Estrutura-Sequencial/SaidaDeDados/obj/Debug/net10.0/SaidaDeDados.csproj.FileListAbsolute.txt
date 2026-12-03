@@ -1,0 +1,14 @@
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/bin/Debug/net10.0/SaidaDeDados
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/bin/Debug/net10.0/SaidaDeDados.deps.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/bin/Debug/net10.0/SaidaDeDados.runtimeconfig.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/bin/Debug/net10.0/SaidaDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/bin/Debug/net10.0/SaidaDeDados.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/SaidaDeDados.GeneratedMSBuildEditorConfig.editorconfig
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/SaidaDeDados.AssemblyInfoInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/SaidaDeDados.AssemblyInfo.cs
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/SaidaDeDados.csproj.CoreCompileInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/SaidaDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/refint/SaidaDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/SaidaDeDados.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/SaidaDeDados.genruntimeconfig.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/SaidaDeDados/obj/Debug/net10.0/ref/SaidaDeDados.dll

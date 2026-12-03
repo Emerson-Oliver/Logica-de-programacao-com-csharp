@@ -1,0 +1,14 @@
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ProcessamentoDeDados.GeneratedMSBuildEditorConfig.editorconfig
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ProcessamentoDeDados.AssemblyInfoInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ProcessamentoDeDados.AssemblyInfo.cs
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ProcessamentoDeDados.csproj.CoreCompileInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/bin/Debug/net10.0/ProcessamentoDeDados
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/bin/Debug/net10.0/ProcessamentoDeDados.deps.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/bin/Debug/net10.0/ProcessamentoDeDados.runtimeconfig.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/bin/Debug/net10.0/ProcessamentoDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/bin/Debug/net10.0/ProcessamentoDeDados.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ProcessamentoDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/refint/ProcessamentoDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ProcessamentoDeDados.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ProcessamentoDeDados.genruntimeconfig.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/ProcessamentoDeDados/obj/Debug/net10.0/ref/ProcessamentoDeDados.dll

@@ -1,0 +1,14 @@
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/bin/Debug/net10.0/EntradaDeDados
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/bin/Debug/net10.0/EntradaDeDados.deps.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/bin/Debug/net10.0/EntradaDeDados.runtimeconfig.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/bin/Debug/net10.0/EntradaDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/bin/Debug/net10.0/EntradaDeDados.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/EntradaDeDados.GeneratedMSBuildEditorConfig.editorconfig
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/EntradaDeDados.AssemblyInfoInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/EntradaDeDados.AssemblyInfo.cs
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/EntradaDeDados.csproj.CoreCompileInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/EntradaDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/refint/EntradaDeDados.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/EntradaDeDados.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/EntradaDeDados.genruntimeconfig.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/EntradaDeDados/obj/Debug/net10.0/ref/EntradaDeDados.dll

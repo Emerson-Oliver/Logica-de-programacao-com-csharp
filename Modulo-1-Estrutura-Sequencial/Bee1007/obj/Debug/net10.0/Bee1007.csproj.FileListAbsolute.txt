@@ -1,0 +1,14 @@
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/Bee1007.GeneratedMSBuildEditorConfig.editorconfig
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/Bee1007.AssemblyInfoInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/Bee1007.AssemblyInfo.cs
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/Bee1007.csproj.CoreCompileInputs.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/bin/Debug/net10.0/Bee1007
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/bin/Debug/net10.0/Bee1007.deps.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/bin/Debug/net10.0/Bee1007.runtimeconfig.json
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/bin/Debug/net10.0/Bee1007.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/bin/Debug/net10.0/Bee1007.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/Bee1007.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/refint/Bee1007.dll
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/Bee1007.pdb
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/Bee1007.genruntimeconfig.cache
+/home/e-oliveira/Dev/Logica de programação/Modulo-1-Estrutura-Sequencial/Bee1007/obj/Debug/net10.0/ref/Bee1007.dll
